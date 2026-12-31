@@ -66,6 +66,8 @@ mean one of them silently failed:
 $ python -m captioncanary autocaptions.txt terms.txt --compare whisper.txt
 ```
 
+> **De-identification boundary:** Only run `harvest` on synthetic or already de-identified transcripts. Regex/token screening is defense-in-depth, **not** HIPAA Safe Harbor de-identification and cannot guarantee removal of rare names, indirect identifiers, or contextual PHI. Canonical org mirror: [`ReforgePsychiatry/caption-canary`](https://github.com/ReforgePsychiatry/caption-canary).
+
 ## Harvest more substitutions
 
 Paired raw / corrected transcripts (JSONL, one object per line with
